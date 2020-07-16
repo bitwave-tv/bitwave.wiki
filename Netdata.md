@@ -10,9 +10,9 @@ bash <(curl -Ss https://my-netdata.io/kickstart.sh)
 ```
 
 ## Reclaiming a node
-This step is needed when cloning servers as cloned servers will attempt to connect using the same server ID.
 Documentation: https://learn.netdata.cloud/docs/agent/claim#remove-and-reclaim-a-node
 
+This step is needed when cloning servers as cloned servers will attempt to connect using the same server ID.
 First remove the existing server credentials:
 ```bash
 cd /var/lib/netdata
